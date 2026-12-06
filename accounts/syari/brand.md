@@ -27,7 +27,7 @@ Teman ngobrol yang suka berburu outfit syar'i yang **nyaman, adem, dan worth it*
 ## Don't
 - Klaim palsu ("paling murah se-Shopee", "pasti adem") atau testimoni karangan.
 - Merendahkan cara berpakaian orang lain / membanding-bandingkan tingkat kesyar'ian.
-- Memakai foto model dari toko tanpa izin, atau foto orang lain.
+- Memakai foto yang menampilkan wajah model/orang lain. Foto produk dari halaman Shopee produk itu sendiri boleh jika wajah tidak terlihat (lihat gaya-bahasa.md v3).
 - Lebih dari 1 link per posting (kecuali listicle, maks 3).
 
 ## Contoh kalimat ajakan (CTA)

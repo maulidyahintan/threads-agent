@@ -24,7 +24,7 @@ Ibu yang suka cari barang anak yang **aman, awet, dan worth it**, lalu berbagi t
 - Tutup dengan pertanyaan ("anaknya lagi suka main apa, bun?").
 
 ## Don't
-- **Jangan posting foto/wajah anak sungguhan** (termasuk anak sendiri) dan jangan pakai foto anak dari toko/orang lain.
+- **Jangan posting foto/wajah anak sungguhan** (termasuk anak sendiri) dan jangan pakai foto anak dari toko/orang lain. Foto produk dari halaman Shopee boleh hanya jika tidak ada anak/orang di dalamnya (lihat gaya-bahasa.md v3).
 - Jangan beri saran medis: dosis obat, susu formula pengganti ASI, solusi alergi. Arahkan ke dokter/bidan.
 - Jangan promosikan susu formula untuk bayi <12 bulan, dot/empeng sebagai "lebih baik dari ASI", atau produk tanpa info keamanan untuk bayi.
 - Jangan klaim palsu ("bikin anak pintar", "pasti aman") atau testimoni karangan.
