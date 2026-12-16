@@ -12,7 +12,7 @@ Kedua akun sudah tersambung ke Buffer (paket Free, 2/3 channel, timezone Jakarta
 ## Aturan main (wajib)
 - **Hanya posting di akun sendiri.** Tidak ada komen massal/otomatis berisi link di postingan orang lain. Itu spam, melanggar aturan Threads & Shopee Affiliate, dan bikin akun di-ban.
 - Membalas pertanyaan orang ("rekomendasi gamis dong") boleh, tapi **manual oleh Intan**, satu per satu, dan harus benar-benar menjawab.
-- Volume wajar: maks 3 posting/hari per akun. Akun baru: minggu pertama lebih banyak konten tanpa link (pemanasan).
+- Volume wajar: maks 5 posting/hari untuk akun anak dan 3 posting/hari untuk akun syar'i (diputuskan Intan 16 Des 2026; dievaluasi setelah 2 minggu). Akun baru: minggu pertama lebih banyak konten tanpa link (pemanasan).
 - Rasio konten: ±60% konten bermanfaat/obrolan, ±40% konten produk berlink.
 - Jujur: jangan klaim sudah memakai produk kalau belum. Pakai "lagi aku incar", "reviewnya bagus", "terjual 10rb+".
 - Cantumkan penanda affiliate di bio (mis. "link = affiliate, komisi kecil buat aku 🙏").
@@ -40,7 +40,8 @@ Kolom wajib (sesuai template Buffer): `text,image_url,tags,posting_time`. Tags h
 ## Jadwal posting default (WIB)
 3 posting/hari per akun (mulai 13 Nov 2026):
 - Syar'i: 13:30, 16:30, 19:30
-- Anak: 14:00, 17:00, 20:00
+- Anak: 14:00, 17:00, 20:00 → mulai 17 Des 2026: 11:30, 14:00, 15:30, 17:00, 20:00 (5 posting/hari)
 (Digeser 19 Nov sesuai jam aktif penonton di Insights: Sen 13–16, Sel 16–19, Min 19–22 WIB.)
 Semua posting pakai Topic tag (lihat prompts/gaya-bahasa.md), jadi dijadwalkan lewat composer Buffer, bukan bulk upload.
 Mulai 18 Nov (pemanasan diakhiri lebih awal atas permintaan Intan): 2 konten tanpa link + 1 posting produk (di jam malam).
+Mulai 17 Des 2026 akun anak: 4 konten tanpa link + 1 posting produk (20:00). Akun syar'i tetap 2 + 1.
