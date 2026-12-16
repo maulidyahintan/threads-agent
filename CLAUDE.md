@@ -19,7 +19,7 @@ Kedua akun sudah tersambung ke Buffer (paket Free, 2/3 channel, timezone Jakarta
 - Batas Threads: 500 karakter/posting, maks 5 link/posting.
 
 ## Gaya bahasa
-Semua posting mengikuti `prompts/gaya-bahasa.md`. Cerita orang pertama ("aku pakai…") hanya dari `accounts/<akun>/pengalaman.md`.
+Semua posting mengikuti `prompts/gaya-bahasa.md` dan `prompts/strategi-v4.md` (aturan posting produk, Tag link, prioritas produk). Cerita orang pertama ("aku pakai…") hanya dari `accounts/<akun>/pengalaman.md`.
 
 ## Alur mingguan
 1. Baca `accounts/<akun>/brand.md`, `products.csv`, `performance.csv`.
