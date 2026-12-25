@@ -29,3 +29,4 @@ Folder: `/Users/macbookprom5/Mama/Lynk Mama/threads` (device_bash: `$HOME/mnt/th
 - Draf ini MENGGANTIKAN SOFT-SELLING-30-HARI.html. Jangan menjadwalkan apa pun ke Buffer sebelum Intan ACC; yang dijadwalkan hanya hari berstatus ACC.
 - Task harian "Threads produk digital harian (@maulidyahintan)" dinonaktifkan sampai ACC.
 - 25 Des 2026: Intan ACC Hari 1–10 (27 Des–5 Jan) dan minta link di balasan terakhir langsung ke halaman produk Lynk (bukan halaman utama). Sudah diubah di doc; rangkaian multi-produk (Hari 5, 22, 30) tetap ke lynk.id/maulidyahintan. Task harian dinyalakan lagi dan kini membaca doc, hanya menjadwalkan hari berstatus ACC.
+- 25 Des 2026: Intan ACC Hari 11–30. Seluruh 30 hari (27 Des 2026 – 25 Jan 2027) berstatus ACC.
