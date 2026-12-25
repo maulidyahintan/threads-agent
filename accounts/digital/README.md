@@ -28,3 +28,4 @@ Folder: `/Users/macbookprom5/Mama/Lynk Mama/threads` (device_bash: `$HOME/mnt/th
 - Atas permintaan Intan, gaya bahasa dipelajari dari 26 posting @maulidyahintan, lalu dibuat draf 30 rangkaian baru (27 Des 2026 – 25 Jan 2027, semua 22 produk Lynk): Claude Doc "Soft selling Threads 30 hari @maulidyahintan" https://claude.ai/artifact/2KwDDC6ZpGZ4tuUhoSkfKh (kolom ACC per hari).
 - Draf ini MENGGANTIKAN SOFT-SELLING-30-HARI.html. Jangan menjadwalkan apa pun ke Buffer sebelum Intan ACC; yang dijadwalkan hanya hari berstatus ACC.
 - Task harian "Threads produk digital harian (@maulidyahintan)" dinonaktifkan sampai ACC.
+- 25 Des 2026: Intan ACC Hari 1–10 (27 Des–5 Jan) dan minta link di balasan terakhir langsung ke halaman produk Lynk (bukan halaman utama). Sudah diubah di doc; rangkaian multi-produk (Hari 5, 22, 30) tetap ke lynk.id/maulidyahintan. Task harian dinyalakan lagi dan kini membaca doc, hanya menjadwalkan hari berstatus ACC.
