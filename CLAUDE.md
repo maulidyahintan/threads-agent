@@ -1,13 +1,14 @@
 # threads-affiliate — konteks untuk Claude
 
-Repo ini mengelola konten 2 akun Threads milik Intan yang mempromosikan produk lewat **Shopee Affiliate** (1 akun Shopee Affiliate untuk keduanya).
+Repo ini mengelola konten akun Threads milik Intan: 2 akun yang mempromosikan produk lewat **Shopee Affiliate** (1 akun Shopee Affiliate untuk keduanya), plus 1 akun soft selling produk digital Intan sendiri (Lynk, bukan affiliate).
 
 | Akun | Threads | Folder | Niche |
 |---|---|---|---|
 | Syar'i | @kianay.aqila | `accounts/syari/` | Fashion syar'i: gamis, abaya, khimar, kaos kaki, inner, outfit syar'i |
 | Anak | @kenzi.abqori | `accounts/anak/` | Fashion anak, mainan, buku anak, perlengkapan bayi & balita |
+| Digital | @maulidyahintan | `accounts/digital/` | Soft selling produk digital di lynk.id/maulidyahintan (coding, AI, karier frontend). Aturan: `accounts/digital/README.md` |
 
-Kedua akun sudah tersambung ke Buffer (paket Free, 2/3 channel, timezone Jakarta). Paket Free: maks 10 posting terjadwal per channel.
+Ketiga akun tersambung ke Buffer (paket Free, 3/3 channel, timezone Jakarta). Akun digital mengikuti aturannya sendiri di `accounts/digital/README.md`; aturan affiliate/Shopee di bawah tidak berlaku untuknya. Paket Free: maks 10 posting terjadwal per channel.
 
 ## Aturan main (wajib)
 - **Hanya posting di akun sendiri.** Tidak ada komen massal/otomatis berisi link di postingan orang lain. Itu spam, melanggar aturan Threads & Shopee Affiliate, dan bikin akun di-ban.
