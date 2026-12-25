@@ -16,7 +16,8 @@ Folder: `/Users/macbookprom5/Mama/Lynk Mama/threads` (device_bash: `$HOME/mnt/th
 
 ## Aturan
 - Format utas: Post utama (+ gambar) → Balasan 1 → 2 → 3 sebagai bagian utas di composer Buffer. Link lynk.id hanya di balasan terakhir, tidak di post utama.
-- Post bertanda GRATIS (produk 01 Cheat Sheet 4K, 13 Cheat Sheet Git, 15 Roadmap): cek harga di lynk.id/maulidyahintan. Kalau belum Rp0/gratis, hapus kata "GRATIS" dari teks.
+- Produk gratis di Lynk (dicek 25 Des 2026): 01 Cheat Sheet 4K, 13 Cheat Sheet Git, 07 Bank Soal Interview. Roadmap 6 Bulan (15) berbayar Rp99rb. Sebelum menjadwalkan, cek harga produk hari itu di lynk.id/maulidyahintan: kalau teks menyebut "GRATIS" tapi produknya berbayar, hapus "GRATIS"; jangan menambahkan harga.
+- Kalender sudah dicocokkan dengan 22 produk Lynk pada 25 Des 2026 (angka halaman/soal/test/sesi sesuai deskripsi). Produk Lynk yang tidak punya rangkaian sendiri: Ebook Kantor AI, Ebook Bot Telegram Pembukuan Cicilan, Kelas Private 1-on-1 (hanya disebut di rangkuman Hari 8 & 30). Cadangan kalender sebelum diperbaiki: SOFT-SELLING-30-HARI.cadangan-2026-12-25.html.
 - Produk harus sudah tayang di Lynk. Kalau belum ada, jangan posting rangkaian itu; ganti dengan rangkaian dari SOFT-SELLING-PRODUK-BARU.html yang produknya sudah tayang dan belum dipakai, atau lewati dan laporkan.
 - Jangan tambah harga, klaim jumlah pembeli, testimoni, atau angka views/penghasilan.
 - Topic: kalender tidak menentukan topic tag; pilih 1 topic yang relevan (mis. Coding, Web Development, AI, Belajar Coding untuk muhasabah: Islam/Muslim) dan catat di output.
