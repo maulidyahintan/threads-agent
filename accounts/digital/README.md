@@ -23,3 +23,8 @@ Folder: `/Users/macbookprom5/Mama/Lynk Mama/threads` (device_bash: `$HOME/mnt/th
 - Topic: kalender tidak menentukan topic tag; pilih 1 topic yang relevan (mis. Coding, Web Development, AI, Belajar Coding untuk muhasabah: Islam/Muslim) dan catat di output.
 - Balas komen (kata kunci) = tugas manual Intan.
 - Salinan tiap posting: `output/YYYY-MM-DD.md` (Hari N, jam, topic, gambar, teks lengkap).
+
+## Update 25 Des 2026 (malam): kalender baru menunggu ACC
+- Atas permintaan Intan, gaya bahasa dipelajari dari 26 posting @maulidyahintan, lalu dibuat draf 30 rangkaian baru (27 Des 2026 – 25 Jan 2027, semua 22 produk Lynk): Claude Doc "Soft selling Threads 30 hari @maulidyahintan" https://claude.ai/artifact/2KwDDC6ZpGZ4tuUhoSkfKh (kolom ACC per hari).
+- Draf ini MENGGANTIKAN SOFT-SELLING-30-HARI.html. Jangan menjadwalkan apa pun ke Buffer sebelum Intan ACC; yang dijadwalkan hanya hari berstatus ACC.
+- Task harian "Threads produk digital harian (@maulidyahintan)" dinonaktifkan sampai ACC.
